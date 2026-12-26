@@ -1,0 +1,40 @@
+{
+  "name": "dsh-pendulum",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "DSH 摆钟：每轮向系统提示注入当前时间/日期/天气（约 35 token/轮），让 AI 不用调工具就知道几点了。",
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "license": "MIT",
+  "keywords": [
+    "dsh",
+    "deepseek-harness",
+    "plugin",
+    "clock",
+    "time",
+    "weather"
+  ],
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "icon.jpg",
+    "locale/*.json",
+    "README.md",
+    "LICENSE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Holin2020/dsh-pendulum.git"
+  },
+  "homepage": "https://github.com/Holin2020/dsh-pendulum#readme",
+  "bugs": {
+    "url": "https://github.com/Holin2020/dsh-pendulum/issues"
+  }
+}

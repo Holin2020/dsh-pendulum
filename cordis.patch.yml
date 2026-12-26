@@ -1,0 +1,7 @@
+- insert:
+    - id: dsh-pendulum
+      name: 'dsh-pendulum'
+      config:
+        latitude: 31.23
+        longitude: 121.47
+        cityName: 上海

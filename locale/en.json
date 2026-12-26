@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "DSH Pendulum",
+    "description": "Injects current time/date/local weather into the system prompt each turn (~35 tokens/turn)."
+  }
+}
